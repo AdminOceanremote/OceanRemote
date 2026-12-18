@@ -38,7 +38,7 @@ void loop() {
 
 ## Installation
 
-- **PlatformIO (`platformio.ini`):** `lib_deps = AdminOceanremote/OceanRemote@^1.0.0`
+- **PlatformIO (`platformio.ini`):** `lib_deps = oceanremote/OceanRemote@^1.0.0`
 - **Arduino IDE:** Search **`OceanRemote`** in **Library Manager** or install as `.ZIP` and open **File -> Examples -> OceanRemote**.
 
 ## License

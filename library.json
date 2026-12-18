@@ -1,0 +1,22 @@
+{
+  "name": "OceanRemote",
+  "version": "1.0.0",
+  "description": "Lightweight non-blocking IoT telemetry, safe GPIO guard, threshold alerts, and JSON payload builder for ESP32, ESP8266, Arduino, and RP2040.",
+  "keywords": ["iot", "esp32", "esp8266", "arduino", "rp2040", "gpio", "telemetry", "cold-chain", "sensor", "webusb"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AdminOceanremote/OceanRemote.git"
+  },
+  "authors": [
+    {
+      "name": "OceanRemote",
+      "email": "admin@oceanremote.net",
+      "url": "https://oceanremote.net",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "homepage": "https://oceanremote.net",
+  "frameworks": "arduino",
+  "platforms": "*"
+}

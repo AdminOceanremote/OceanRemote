@@ -1,0 +1,16 @@
+OceanRemoteNode	KEYWORD1
+OceanRemoteTimer	KEYWORD1
+OceanRemotePinSafety	KEYWORD1
+begin	KEYWORD2
+clearMetrics	KEYWORD2
+addMetric	KEYWORD2
+addStatus	KEYWORD2
+buildJson	KEYWORD2
+publishSerial	KEYWORD2
+ready	KEYWORD2
+reset	KEYWORD2
+isSafeEsp32Pin	KEYWORD2
+isEsp32Adc2Pin	KEYWORD2
+isSafeEsp8266Pin	KEYWORD2
+inRange	KEYWORD2
+OCEANREMOTE_VERSION	LITERAL1
